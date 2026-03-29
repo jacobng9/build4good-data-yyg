@@ -173,6 +173,16 @@ document.getElementById('btn-guess').addEventListener('click', () => {
     document.getElementById('fact-mass').innerText = currentMeteorite.mass.toLocaleString();
     document.getElementById('fact-year').innerText = currentMeteorite.year;
     document.getElementById('fact-class').innerText = currentMeteorite.type;
+    
+    // Populate Fun Facts
+    document.getElementById('fact-rank').innerText = currentMeteorite.rank;
+    
+    // Add logic to make "Fell" or "Found" sound natural in the sentence
+    let statusText = currentMeteorite.status === "Fell" ? "Observed Falling" : "Found Later";
+    document.getElementById('fact-status').innerText = statusText;
+    
+    document.getElementById('fact-year-count').innerText = currentMeteorite.yearCount.toLocaleString();
+    document.getElementById('fact-nearby-count').innerText = currentMeteorite.nearbyCount.toLocaleString();
 
     document.getElementById('modal-result').classList.remove('hidden');
     document.getElementById('guess-widget').style.pointerEvents = 'none';

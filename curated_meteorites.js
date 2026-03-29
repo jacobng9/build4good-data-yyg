@@ -6,7 +6,10 @@ const curatedMeteorites = [
     "lat": -19.58333,
     "lng": 17.91667,
     "type": "Iron, IVB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 1,
+    "yearCount": 14,
+    "nearbyCount": 0
   },
   {
     "name": "Cape York",
@@ -15,7 +18,10 @@ const curatedMeteorites = [
     "lat": 76.13333,
     "lng": -64.93333,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 2,
+    "yearCount": 5,
+    "nearbyCount": 1
   },
   {
     "name": "Campo del Cielo",
@@ -24,7 +30,10 @@ const curatedMeteorites = [
     "lat": -27.46667,
     "lng": -60.58333,
     "type": "Iron, IAB-MG",
-    "status": "Found"
+    "status": "Found",
+    "rank": 3,
+    "yearCount": 1,
+    "nearbyCount": 3
   },
   {
     "name": "Canyon Diablo",
@@ -33,7 +42,10 @@ const curatedMeteorites = [
     "lat": 35.05,
     "lng": -111.03333,
     "type": "Iron, IAB-MG",
-    "status": "Found"
+    "status": "Found",
+    "rank": 4,
+    "yearCount": 10,
+    "nearbyCount": 13
   },
   {
     "name": "Armanty",
@@ -42,7 +54,10 @@ const curatedMeteorites = [
     "lat": 47.0,
     "lng": 88.0,
     "type": "Iron, IIIE",
-    "status": "Found"
+    "status": "Found",
+    "rank": 5,
+    "yearCount": 17,
+    "nearbyCount": 0
   },
   {
     "name": "Gibeon",
@@ -51,7 +66,10 @@ const curatedMeteorites = [
     "lat": -25.5,
     "lng": 18.0,
     "type": "Iron, IVA",
-    "status": "Found"
+    "status": "Found",
+    "rank": 6,
+    "yearCount": 5,
+    "nearbyCount": 4
   },
   {
     "name": "Chupaderos",
@@ -60,7 +78,10 @@ const curatedMeteorites = [
     "lat": 27.0,
     "lng": -105.1,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 7,
+    "yearCount": 8,
+    "nearbyCount": 14
   },
   {
     "name": "Mundrabilla",
@@ -69,7 +90,10 @@ const curatedMeteorites = [
     "lat": -30.78333,
     "lng": 127.55,
     "type": "Iron, IAB-ung",
-    "status": "Found"
+    "status": "Found",
+    "rank": 8,
+    "yearCount": 11,
+    "nearbyCount": 239
   },
   {
     "name": "Sikhote-Alin",
@@ -78,7 +102,10 @@ const curatedMeteorites = [
     "lat": 46.16,
     "lng": 134.65333,
     "type": "Iron, IIAB",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 9,
+    "yearCount": 17,
+    "nearbyCount": 0
   },
   {
     "name": "Bacubirito",
@@ -87,7 +114,10 @@ const curatedMeteorites = [
     "lat": 26.2,
     "lng": -107.83333,
     "type": "Iron, ungrouped",
-    "status": "Found"
+    "status": "Found",
+    "rank": 10,
+    "yearCount": 15,
+    "nearbyCount": 1
   },
   {
     "name": "Mbosi",
@@ -96,7 +126,10 @@ const curatedMeteorites = [
     "lat": -9.11667,
     "lng": 33.06667,
     "type": "Iron, ungrouped",
-    "status": "Found"
+    "status": "Found",
+    "rank": 11,
+    "yearCount": 18,
+    "nearbyCount": 3
   },
   {
     "name": "Willamette",
@@ -105,7 +138,10 @@ const curatedMeteorites = [
     "lat": 45.36667,
     "lng": -122.58333,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 12,
+    "yearCount": 12,
+    "nearbyCount": 2
   },
   {
     "name": "Morito",
@@ -114,7 +150,10 @@ const curatedMeteorites = [
     "lat": 27.05,
     "lng": -105.43333,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 13,
+    "yearCount": 1,
+    "nearbyCount": 13
   },
   {
     "name": "Nantan",
@@ -123,7 +162,10 @@ const curatedMeteorites = [
     "lat": 25.1,
     "lng": 107.7,
     "type": "Iron, IAB-MG",
-    "status": "Found"
+    "status": "Found",
+    "rank": 14,
+    "yearCount": 18,
+    "nearbyCount": 0
   },
   {
     "name": "Cranbourne",
@@ -132,7 +174,10 @@ const curatedMeteorites = [
     "lat": -38.1,
     "lng": 145.3,
     "type": "Iron, IAB-MG",
-    "status": "Found"
+    "status": "Found",
+    "rank": 15,
+    "yearCount": 9,
+    "nearbyCount": 3
   },
   {
     "name": "Santa Catharina",
@@ -141,7 +186,10 @@ const curatedMeteorites = [
     "lat": -26.21667,
     "lng": -48.6,
     "type": "Iron, IAB-ung",
-    "status": "Found"
+    "status": "Found",
+    "rank": 16,
+    "yearCount": 13,
+    "nearbyCount": 2
   },
   {
     "name": "Bendeg\u00f3",
@@ -150,7 +198,10 @@ const curatedMeteorites = [
     "lat": -10.11667,
     "lng": -39.2,
     "type": "Iron, IC",
-    "status": "Found"
+    "status": "Found",
+    "rank": 17,
+    "yearCount": 2,
+    "nearbyCount": 1
   },
   {
     "name": "Brenham",
@@ -159,7 +210,10 @@ const curatedMeteorites = [
     "lat": 37.5825,
     "lng": -99.16361,
     "type": "Pallasite, PMG-an",
-    "status": "Found"
+    "status": "Found",
+    "rank": 18,
+    "yearCount": 9,
+    "nearbyCount": 46
   },
   {
     "name": "Jilin",
@@ -168,7 +222,10 @@ const curatedMeteorites = [
     "lat": 44.05,
     "lng": 126.16667,
     "type": "H5",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 19,
+    "yearCount": 39,
+    "nearbyCount": 2
   },
   {
     "name": "Vaca Muerta",
@@ -177,7 +234,10 @@ const curatedMeteorites = [
     "lat": -25.75,
     "lng": -70.5,
     "type": "Mesosiderite-A1",
-    "status": "Found"
+    "status": "Found",
+    "rank": 20,
+    "yearCount": 6,
+    "nearbyCount": 323
   },
   {
     "name": "Youndegin",
@@ -186,7 +246,10 @@ const curatedMeteorites = [
     "lat": -32.1,
     "lng": 117.71667,
     "type": "Iron, IAB-MG",
-    "status": "Found"
+    "status": "Found",
+    "rank": 21,
+    "yearCount": 11,
+    "nearbyCount": 7
   },
   {
     "name": "Al Haggounia 001",
@@ -195,7 +258,10 @@ const curatedMeteorites = [
     "lat": 27.5,
     "lng": -12.5,
     "type": "Aubrite",
-    "status": "Found"
+    "status": "Found",
+    "rank": 22,
+    "yearCount": 162,
+    "nearbyCount": 18
   },
   {
     "name": "Toluca",
@@ -204,7 +270,10 @@ const curatedMeteorites = [
     "lat": 19.56667,
     "lng": -99.56667,
     "type": "Iron, IAB-sLL",
-    "status": "Found"
+    "status": "Found",
+    "rank": 23,
+    "yearCount": 1,
+    "nearbyCount": 4
   },
   {
     "name": "Xifu",
@@ -213,7 +282,10 @@ const curatedMeteorites = [
     "lat": 36.3,
     "lng": 120.48333,
     "type": "Iron, IAB complex",
-    "status": "Found"
+    "status": "Found",
+    "rank": 24,
+    "yearCount": 234,
+    "nearbyCount": 0
   },
   {
     "name": "Yingde",
@@ -222,7 +294,10 @@ const curatedMeteorites = [
     "lat": 24.2,
     "lng": 113.4,
     "type": "Iron, IVA",
-    "status": "Found"
+    "status": "Found",
+    "rank": 25,
+    "yearCount": 30,
+    "nearbyCount": 1
   },
   {
     "name": "Old Woman",
@@ -231,7 +306,10 @@ const curatedMeteorites = [
     "lat": 34.46667,
     "lng": -115.23333,
     "type": "Iron, IIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 26,
+    "yearCount": 39,
+    "nearbyCount": 178
   },
   {
     "name": "Wabar",
@@ -240,7 +318,10 @@ const curatedMeteorites = [
     "lat": 21.49972,
     "lng": 50.47222,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 27,
+    "yearCount": 15,
+    "nearbyCount": 3
   },
   {
     "name": "Huckitta",
@@ -249,7 +330,10 @@ const curatedMeteorites = [
     "lat": -22.36667,
     "lng": 135.76667,
     "type": "Pallasite, PMG-an",
-    "status": "Found"
+    "status": "Found",
+    "rank": 28,
+    "yearCount": 18,
+    "nearbyCount": 2
   },
   {
     "name": "Navajo",
@@ -258,7 +342,10 @@ const curatedMeteorites = [
     "lat": 35.33333,
     "lng": -109.5,
     "type": "Iron, IIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 29,
+    "yearCount": 18,
+    "nearbyCount": 7
   },
   {
     "name": "Coahuila",
@@ -267,7 +354,10 @@ const curatedMeteorites = [
     "lat": 28.7,
     "lng": -102.73333,
     "type": "Iron, IIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 30,
+    "yearCount": 5,
+    "nearbyCount": 4
   },
   {
     "name": "Allende",
@@ -276,7 +366,10 @@ const curatedMeteorites = [
     "lat": 26.96667,
     "lng": -105.31667,
     "type": "CV3",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 31,
+    "yearCount": 58,
+    "nearbyCount": 12
   },
   {
     "name": "Campinorte",
@@ -285,7 +378,10 @@ const curatedMeteorites = [
     "lat": -14.258,
     "lng": -49.15917,
     "type": "Iron, ungrouped",
-    "status": "Found"
+    "status": "Found",
+    "rank": 32,
+    "yearCount": 117,
+    "nearbyCount": 1
   },
   {
     "name": "Henbury",
@@ -294,7 +390,10 @@ const curatedMeteorites = [
     "lat": -24.56667,
     "lng": 133.16667,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 33,
+    "yearCount": 17,
+    "nearbyCount": 3
   },
   {
     "name": "Zhaoping",
@@ -303,7 +402,10 @@ const curatedMeteorites = [
     "lat": 24.23333,
     "lng": 111.18333,
     "type": "Iron, IAB complex",
-    "status": "Found"
+    "status": "Found",
+    "rank": 34,
+    "yearCount": 37,
+    "nearbyCount": 0
   },
   {
     "name": "Santa Luzia",
@@ -312,7 +414,10 @@ const curatedMeteorites = [
     "lat": -16.26667,
     "lng": -47.95,
     "type": "Iron, IIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 35,
+    "yearCount": 18,
+    "nearbyCount": 0
   },
   {
     "name": "Ghubara",
@@ -321,7 +426,10 @@ const curatedMeteorites = [
     "lat": 19.22778,
     "lng": 56.14278,
     "type": "L5",
-    "status": "Found"
+    "status": "Found",
+    "rank": 36,
+    "yearCount": 21,
+    "nearbyCount": 1553
   },
   {
     "name": "Gebel Kamil",
@@ -330,7 +438,10 @@ const curatedMeteorites = [
     "lat": 22.01833,
     "lng": 26.08778,
     "type": "Iron, ungrouped",
-    "status": "Found"
+    "status": "Found",
+    "rank": 37,
+    "yearCount": 293,
+    "nearbyCount": 0
   },
   {
     "name": "Odessa (iron)",
@@ -339,7 +450,10 @@ const curatedMeteorites = [
     "lat": 31.71667,
     "lng": -102.4,
     "type": "Iron, IAB-MG",
-    "status": "Found"
+    "status": "Found",
+    "rank": 38,
+    "yearCount": 15,
+    "nearbyCount": 60
   },
   {
     "name": "Casas Grandes",
@@ -348,7 +462,10 @@ const curatedMeteorites = [
     "lat": 30.4,
     "lng": -107.8,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 39,
+    "yearCount": 8,
+    "nearbyCount": 1
   },
   {
     "name": "Bitburg",
@@ -357,7 +474,10 @@ const curatedMeteorites = [
     "lat": 49.96667,
     "lng": 6.53333,
     "type": "Iron, IAB complex",
-    "status": "Found"
+    "status": "Found",
+    "rank": 40,
+    "yearCount": 3,
+    "nearbyCount": 12
   },
   {
     "name": "Quinn Canyon",
@@ -366,7 +486,10 @@ const curatedMeteorites = [
     "lat": 38.08333,
     "lng": -115.53333,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 41,
+    "yearCount": 13,
+    "nearbyCount": 7
   },
   {
     "name": "Charcas",
@@ -375,7 +498,10 @@ const curatedMeteorites = [
     "lat": 23.08333,
     "lng": -101.01667,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 42,
+    "yearCount": 5,
+    "nearbyCount": 3
   },
   {
     "name": "Santa Apolonia",
@@ -384,7 +510,10 @@ const curatedMeteorites = [
     "lat": 19.21667,
     "lng": -98.3,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 43,
+    "yearCount": 6,
+    "nearbyCount": 4
   },
   {
     "name": "Tsarev",
@@ -393,7 +522,10 @@ const curatedMeteorites = [
     "lat": 48.7,
     "lng": 45.7,
     "type": "L5",
-    "status": "Found"
+    "status": "Found",
+    "rank": 44,
+    "yearCount": 52,
+    "nearbyCount": 4
   },
   {
     "name": "Alkhamasin",
@@ -402,7 +534,10 @@ const curatedMeteorites = [
     "lat": 20.6,
     "lng": 44.88333,
     "type": "Iron, IIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 45,
+    "yearCount": 17,
+    "nearbyCount": 0
   },
   {
     "name": "Kouga Mountains",
@@ -411,7 +546,10 @@ const curatedMeteorites = [
     "lat": -33.61667,
     "lng": 24.0,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 46,
+    "yearCount": 22,
+    "nearbyCount": 1
   },
   {
     "name": "Goose Lake",
@@ -420,7 +558,10 @@ const curatedMeteorites = [
     "lat": 41.98,
     "lng": -120.54167,
     "type": "Iron, IAB-sLL",
-    "status": "Found"
+    "status": "Found",
+    "rank": 47,
+    "yearCount": 44,
+    "nearbyCount": 2
   },
   {
     "name": "Murnpeowie",
@@ -429,7 +570,10 @@ const curatedMeteorites = [
     "lat": -29.58333,
     "lng": 139.9,
     "type": "Iron, IC",
-    "status": "Found"
+    "status": "Found",
+    "rank": 48,
+    "yearCount": 10,
+    "nearbyCount": 15
   },
   {
     "name": "Kunya-Urgench",
@@ -438,7 +582,10 @@ const curatedMeteorites = [
     "lat": 42.25,
     "lng": 59.2,
     "type": "H5",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 49,
+    "yearCount": 287,
+    "nearbyCount": 1
   },
   {
     "name": "Norton County",
@@ -447,7 +594,10 @@ const curatedMeteorites = [
     "lat": 39.68333,
     "lng": -99.86667,
     "type": "Aubrite",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 50,
+    "yearCount": 19,
+    "nearbyCount": 75
   },
   {
     "name": "Fukang",
@@ -456,7 +606,10 @@ const curatedMeteorites = [
     "lat": 44.43333,
     "lng": 87.63333,
     "type": "Pallasite, PMG",
-    "status": "Found"
+    "status": "Found",
+    "rank": 51,
+    "yearCount": 689,
+    "nearbyCount": 0
   },
   {
     "name": "Bilibino",
@@ -465,7 +618,10 @@ const curatedMeteorites = [
     "lat": 67.3,
     "lng": 160.8,
     "type": "Iron, IIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 52,
+    "yearCount": 39,
+    "nearbyCount": 1
   },
   {
     "name": "Zacatecas (1792)",
@@ -474,7 +630,10 @@ const curatedMeteorites = [
     "lat": 22.81667,
     "lng": -102.56667,
     "type": "Iron, ungrouped",
-    "status": "Found"
+    "status": "Found",
+    "rank": 53,
+    "yearCount": 1,
+    "nearbyCount": 6
   },
   {
     "name": "Los Sauces",
@@ -483,7 +642,10 @@ const curatedMeteorites = [
     "lat": -29.41667,
     "lng": -66.85,
     "type": "Iron",
-    "status": "Found"
+    "status": "Found",
+    "rank": 54,
+    "yearCount": 52,
+    "nearbyCount": 2
   },
   {
     "name": "Tucson",
@@ -492,7 +654,10 @@ const curatedMeteorites = [
     "lat": 31.85,
     "lng": -110.96667,
     "type": "Iron, ungrouped",
-    "status": "Found"
+    "status": "Found",
+    "rank": 55,
+    "yearCount": 8,
+    "nearbyCount": 27
   },
   {
     "name": "Cosby's Creek",
@@ -501,7 +666,10 @@ const curatedMeteorites = [
     "lat": 35.78333,
     "lng": -83.25,
     "type": "Iron, IAB-MG",
-    "status": "Found"
+    "status": "Found",
+    "rank": 56,
+    "yearCount": 5,
+    "nearbyCount": 28
   },
   {
     "name": "Imilac",
@@ -510,7 +678,10 @@ const curatedMeteorites = [
     "lat": -24.20333,
     "lng": -68.80667,
     "type": "Pallasite, PMG",
-    "status": "Found"
+    "status": "Found",
+    "rank": 57,
+    "yearCount": 6,
+    "nearbyCount": 82
   },
   {
     "name": "Zhigansk",
@@ -519,7 +690,10 @@ const curatedMeteorites = [
     "lat": 68.0,
     "lng": 128.3,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 58,
+    "yearCount": 24,
+    "nearbyCount": 0
   },
   {
     "name": "Bondoc",
@@ -528,7 +702,10 @@ const curatedMeteorites = [
     "lat": 13.51667,
     "lng": 122.45,
     "type": "Mesosiderite-B4",
-    "status": "Found"
+    "status": "Found",
+    "rank": 59,
+    "yearCount": 25,
+    "nearbyCount": 0
   },
   {
     "name": "Santa Rosa",
@@ -537,7 +714,10 @@ const curatedMeteorites = [
     "lat": 5.91667,
     "lng": -73.0,
     "type": "Iron, IC",
-    "status": "Found"
+    "status": "Found",
+    "rank": 60,
+    "yearCount": 5,
+    "nearbyCount": 0
   },
   {
     "name": "Brahin",
@@ -546,7 +726,10 @@ const curatedMeteorites = [
     "lat": 52.5,
     "lng": 30.33333,
     "type": "Pallasite, PMG",
-    "status": "Found"
+    "status": "Found",
+    "rank": 61,
+    "yearCount": 5,
+    "nearbyCount": 2
   },
   {
     "name": "Red River",
@@ -555,7 +738,10 @@ const curatedMeteorites = [
     "lat": 32.0,
     "lng": -95.0,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 62,
+    "yearCount": 5,
+    "nearbyCount": 4
   },
   {
     "name": "Sardis",
@@ -564,7 +750,10 @@ const curatedMeteorites = [
     "lat": 32.94889,
     "lng": -81.865,
     "type": "Iron, IAB complex",
-    "status": "Found"
+    "status": "Found",
+    "rank": 63,
+    "yearCount": 37,
+    "nearbyCount": 10
   },
   {
     "name": "Wolf Creek",
@@ -573,7 +762,10 @@ const curatedMeteorites = [
     "lat": -19.3,
     "lng": 127.76667,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 64,
+    "yearCount": 17,
+    "nearbyCount": 0
   },
   {
     "name": "Esquel",
@@ -582,7 +774,10 @@ const curatedMeteorites = [
     "lat": -42.9,
     "lng": -71.33333,
     "type": "Pallasite, PMG",
-    "status": "Found"
+    "status": "Found",
+    "rank": 65,
+    "yearCount": 19,
+    "nearbyCount": 0
   },
   {
     "name": "Gladstone (iron)",
@@ -591,7 +786,10 @@ const curatedMeteorites = [
     "lat": -23.9,
     "lng": 151.3,
     "type": "Iron, IAB-MG",
-    "status": "Found"
+    "status": "Found",
+    "rank": 66,
+    "yearCount": 13,
+    "nearbyCount": 1
   },
   {
     "name": "Mount Dooling",
@@ -600,7 +798,10 @@ const curatedMeteorites = [
     "lat": -29.45,
     "lng": 119.71667,
     "type": "Iron, IC",
-    "status": "Found"
+    "status": "Found",
+    "rank": 67,
+    "yearCount": 10,
+    "nearbyCount": 5
   },
   {
     "name": "Krasnojarsk",
@@ -609,7 +810,10 @@ const curatedMeteorites = [
     "lat": 54.9,
     "lng": 91.8,
     "type": "Pallasite, PMG-an",
-    "status": "Found"
+    "status": "Found",
+    "rank": 68,
+    "yearCount": 1,
+    "nearbyCount": 0
   },
   {
     "name": "Plainview (1917)",
@@ -618,7 +822,10 @@ const curatedMeteorites = [
     "lat": 34.11667,
     "lng": -101.78333,
     "type": "H5",
-    "status": "Found"
+    "status": "Found",
+    "rank": 69,
+    "yearCount": 19,
+    "nearbyCount": 249
   },
   {
     "name": "Davis Mountains",
@@ -627,7 +834,10 @@ const curatedMeteorites = [
     "lat": 30.75,
     "lng": -104.25,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 70,
+    "yearCount": 22,
+    "nearbyCount": 5
   },
   {
     "name": "Arispe",
@@ -636,7 +846,10 @@ const curatedMeteorites = [
     "lat": 30.33333,
     "lng": -109.98333,
     "type": "Iron, IC",
-    "status": "Found"
+    "status": "Found",
+    "rank": 71,
+    "yearCount": 9,
+    "nearbyCount": 2
   },
   {
     "name": "Zerhamra",
@@ -645,7 +858,10 @@ const curatedMeteorites = [
     "lat": 29.85861,
     "lng": -2.645,
     "type": "Iron, IIIAB-an",
-    "status": "Found"
+    "status": "Found",
+    "rank": 72,
+    "yearCount": 34,
+    "nearbyCount": 4
   },
   {
     "name": "Itapuranga",
@@ -654,7 +870,10 @@ const curatedMeteorites = [
     "lat": -15.58333,
     "lng": -50.15,
     "type": "Iron, IAB-MG",
-    "status": "Found"
+    "status": "Found",
+    "rank": 73,
+    "yearCount": 1,
+    "nearbyCount": 1
   },
   {
     "name": "La Caille",
@@ -663,7 +882,10 @@ const curatedMeteorites = [
     "lat": 43.73333,
     "lng": 6.78333,
     "type": "Iron, ungrouped",
-    "status": "Found"
+    "status": "Found",
+    "rank": 74,
+    "yearCount": 2,
+    "nearbyCount": 6
   },
   {
     "name": "Jianshi",
@@ -672,7 +894,10 @@ const curatedMeteorites = [
     "lat": 30.80833,
     "lng": 109.5,
     "type": "Iron, IIIAB",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 75,
+    "yearCount": 20,
+    "nearbyCount": 1
   },
   {
     "name": "Adzhi-Bogdo (iron)",
@@ -681,7 +906,10 @@ const curatedMeteorites = [
     "lat": 44.86667,
     "lng": 95.41667,
     "type": "Iron, IAB complex",
-    "status": "Found"
+    "status": "Found",
+    "rank": 76,
+    "yearCount": 17,
+    "nearbyCount": 1
   },
   {
     "name": "Long Island",
@@ -690,7 +918,10 @@ const curatedMeteorites = [
     "lat": 39.93333,
     "lng": -99.6,
     "type": "L6",
-    "status": "Found"
+    "status": "Found",
+    "rank": 77,
+    "yearCount": 10,
+    "nearbyCount": 67
   },
   {
     "name": "Jiddat al Harasis 073",
@@ -699,7 +930,10 @@ const curatedMeteorites = [
     "lat": 19.7,
     "lng": 55.73333,
     "type": "L6",
-    "status": "Found"
+    "status": "Found",
+    "rank": 78,
+    "yearCount": 440,
+    "nearbyCount": 1906
   },
   {
     "name": "Rateldraai",
@@ -708,7 +942,10 @@ const curatedMeteorites = [
     "lat": -28.83333,
     "lng": 21.13333,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 79,
+    "yearCount": 10,
+    "nearbyCount": 1
   },
   {
     "name": "Drum Mountains",
@@ -717,7 +954,10 @@ const curatedMeteorites = [
     "lat": 39.5,
     "lng": -112.9,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 80,
+    "yearCount": 18,
+    "nearbyCount": 11
   },
   {
     "name": "Grant",
@@ -726,7 +966,10 @@ const curatedMeteorites = [
     "lat": 35.16667,
     "lng": -107.88333,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 81,
+    "yearCount": 15,
+    "nearbyCount": 13
   },
   {
     "name": "Tamentit",
@@ -735,7 +978,10 @@ const curatedMeteorites = [
     "lat": 27.71667,
     "lng": -0.25,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 82,
+    "yearCount": 4,
+    "nearbyCount": 17
   },
   {
     "name": "Trenton",
@@ -744,7 +990,10 @@ const curatedMeteorites = [
     "lat": 43.36667,
     "lng": -88.13333,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 83,
+    "yearCount": 8,
+    "nearbyCount": 8
   },
   {
     "name": "Haig",
@@ -753,7 +1002,10 @@ const curatedMeteorites = [
     "lat": -31.38333,
     "lng": 125.63333,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 84,
+    "yearCount": 19,
+    "nearbyCount": 87
   },
   {
     "name": "Knyahinya",
@@ -762,7 +1014,10 @@ const curatedMeteorites = [
     "lat": 48.9,
     "lng": 22.4,
     "type": "L/LL5",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 85,
+    "yearCount": 12,
+    "nearbyCount": 7
   },
   {
     "name": "Ochansk",
@@ -771,7 +1026,10 @@ const curatedMeteorites = [
     "lat": 57.78333,
     "lng": 55.26667,
     "type": "H4",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 86,
+    "yearCount": 21,
+    "nearbyCount": 0
   },
   {
     "name": "Boxhole",
@@ -780,7 +1038,10 @@ const curatedMeteorites = [
     "lat": -22.61667,
     "lng": 135.2,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 87,
+    "yearCount": 52,
+    "nearbyCount": 3
   },
   {
     "name": "El Timbu",
@@ -789,7 +1050,10 @@ const curatedMeteorites = [
     "lat": -33.11667,
     "lng": -60.96667,
     "type": "Iron",
-    "status": "Found"
+    "status": "Found",
+    "rank": 88,
+    "yearCount": 20,
+    "nearbyCount": 6
   },
   {
     "name": "Prambanan",
@@ -798,7 +1062,10 @@ const curatedMeteorites = [
     "lat": -7.56667,
     "lng": 110.83333,
     "type": "Iron, ungrouped",
-    "status": "Found"
+    "status": "Found",
+    "rank": 89,
+    "yearCount": 1,
+    "nearbyCount": 8
   },
   {
     "name": "Wildara",
@@ -807,7 +1074,10 @@ const curatedMeteorites = [
     "lat": -28.23333,
     "lng": 120.85,
     "type": "H5",
-    "status": "Found"
+    "status": "Found",
+    "rank": 90,
+    "yearCount": 52,
+    "nearbyCount": 6
   },
   {
     "name": "Jepara",
@@ -816,7 +1086,10 @@ const curatedMeteorites = [
     "lat": -6.6,
     "lng": 110.73333,
     "type": "Pallasite, PMG",
-    "status": "Found"
+    "status": "Found",
+    "rank": 91,
+    "yearCount": 254,
+    "nearbyCount": 7
   },
   {
     "name": "Saint-Aubin",
@@ -825,7 +1098,10 @@ const curatedMeteorites = [
     "lat": 48.48333,
     "lng": 3.58333,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 92,
+    "yearCount": 52,
+    "nearbyCount": 6
   },
   {
     "name": "Carbo",
@@ -834,7 +1110,10 @@ const curatedMeteorites = [
     "lat": 29.66667,
     "lng": -111.5,
     "type": "Iron, IID",
-    "status": "Found"
+    "status": "Found",
+    "rank": 93,
+    "yearCount": 16,
+    "nearbyCount": 2
   },
   {
     "name": "Etter",
@@ -843,7 +1122,10 @@ const curatedMeteorites = [
     "lat": 35.98333,
     "lng": -101.9,
     "type": "L5",
-    "status": "Found"
+    "status": "Found",
+    "rank": 94,
+    "yearCount": 45,
+    "nearbyCount": 66
   },
   {
     "name": "Sayh al Uhaymir 001",
@@ -852,7 +1134,10 @@ const curatedMeteorites = [
     "lat": 20.51667,
     "lng": 56.66667,
     "type": "L5",
-    "status": "Found"
+    "status": "Found",
+    "rank": 95,
+    "yearCount": 689,
+    "nearbyCount": 1326
   },
   {
     "name": "Wallapai",
@@ -861,7 +1146,10 @@ const curatedMeteorites = [
     "lat": 35.8,
     "lng": -113.7,
     "type": "Iron, IID",
-    "status": "Found"
+    "status": "Found",
+    "rank": 96,
+    "yearCount": 16,
+    "nearbyCount": 76
   },
   {
     "name": "Yanhuitlan",
@@ -870,7 +1158,10 @@ const curatedMeteorites = [
     "lat": 17.53333,
     "lng": -97.35,
     "type": "Iron, IVA",
-    "status": "Found"
+    "status": "Found",
+    "rank": 97,
+    "yearCount": 3,
+    "nearbyCount": 4
   },
   {
     "name": "Paragould",
@@ -879,7 +1170,10 @@ const curatedMeteorites = [
     "lat": 36.06667,
     "lng": -90.5,
     "type": "LL5",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 98,
+    "yearCount": 18,
+    "nearbyCount": 9
   },
   {
     "name": "Augustinovka",
@@ -888,7 +1182,10 @@ const curatedMeteorites = [
     "lat": 48.06667,
     "lng": 35.08333,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 99,
+    "yearCount": 20,
+    "nearbyCount": 4
   },
   {
     "name": "Pei Xian",
@@ -897,7 +1194,10 @@ const curatedMeteorites = [
     "lat": 34.7,
     "lng": 117.0,
     "type": "Iron",
-    "status": "Found"
+    "status": "Found",
+    "rank": 100,
+    "yearCount": 19,
+    "nearbyCount": 3
   },
   {
     "name": "Mount Joy",
@@ -906,7 +1206,10 @@ const curatedMeteorites = [
     "lat": 39.78333,
     "lng": -77.21667,
     "type": "Iron, IIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 101,
+    "yearCount": 21,
+    "nearbyCount": 6
   },
   {
     "name": "Mont Dieu",
@@ -915,7 +1218,10 @@ const curatedMeteorites = [
     "lat": 49.55,
     "lng": 4.86667,
     "type": "Iron, ungrouped",
-    "status": "Found"
+    "status": "Found",
+    "rank": 102,
+    "yearCount": 105,
+    "nearbyCount": 8
   },
   {
     "name": "Hugoton",
@@ -924,7 +1230,10 @@ const curatedMeteorites = [
     "lat": 37.2,
     "lng": -101.35,
     "type": "H5",
-    "status": "Found"
+    "status": "Found",
+    "rank": 103,
+    "yearCount": 16,
+    "nearbyCount": 51
   },
   {
     "name": "Longtian",
@@ -933,7 +1242,10 @@ const curatedMeteorites = [
     "lat": 27.35,
     "lng": 108.5,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 104,
+    "yearCount": 235,
+    "nearbyCount": 1
   },
   {
     "name": "Kokstad",
@@ -942,7 +1254,10 @@ const curatedMeteorites = [
     "lat": -30.55,
     "lng": 29.41667,
     "type": "Iron, IIIE",
-    "status": "Found"
+    "status": "Found",
+    "rank": 105,
+    "yearCount": 11,
+    "nearbyCount": 3
   },
   {
     "name": "Bjurb\u00f6le",
@@ -951,7 +1266,10 @@ const curatedMeteorites = [
     "lat": 60.4,
     "lng": 25.8,
     "type": "L/LL4",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 106,
+    "yearCount": 14,
+    "nearbyCount": 5
   },
   {
     "name": "Millbillillie",
@@ -960,7 +1278,10 @@ const curatedMeteorites = [
     "lat": -26.45,
     "lng": 120.36667,
     "type": "Eucrite-mmict",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 107,
+    "yearCount": 26,
+    "nearbyCount": 9
   },
   {
     "name": "Mount Edith",
@@ -969,7 +1290,10 @@ const curatedMeteorites = [
     "lat": -22.5,
     "lng": 116.16667,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 108,
+    "yearCount": 11,
+    "nearbyCount": 2
   },
   {
     "name": "Sterlitamak",
@@ -978,7 +1302,10 @@ const curatedMeteorites = [
     "lat": 53.66667,
     "lng": 55.98333,
     "type": "Iron, IIIAB",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 109,
+    "yearCount": 210,
+    "nearbyCount": 2
   },
   {
     "name": "Seymchan",
@@ -987,7 +1314,10 @@ const curatedMeteorites = [
     "lat": 62.9,
     "lng": 152.43333,
     "type": "Pallasite, PMG",
-    "status": "Found"
+    "status": "Found",
+    "rank": 110,
+    "yearCount": 34,
+    "nearbyCount": 0
   },
   {
     "name": "Estherville",
@@ -996,7 +1326,10 @@ const curatedMeteorites = [
     "lat": 43.41667,
     "lng": -94.83333,
     "type": "Mesosiderite-A3/4",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 111,
+    "yearCount": 14,
+    "nearbyCount": 6
   },
   {
     "name": "Tamarugal",
@@ -1005,7 +1338,10 @@ const curatedMeteorites = [
     "lat": -20.8,
     "lng": -69.66667,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 112,
+    "yearCount": 22,
+    "nearbyCount": 5
   },
   {
     "name": "Guffey",
@@ -1014,7 +1350,10 @@ const curatedMeteorites = [
     "lat": 38.76667,
     "lng": -105.51667,
     "type": "Iron, ungrouped",
-    "status": "Found"
+    "status": "Found",
+    "rank": 113,
+    "yearCount": 16,
+    "nearbyCount": 22
   },
   {
     "name": "Nova Petropolis",
@@ -1023,7 +1362,10 @@ const curatedMeteorites = [
     "lat": -29.43333,
     "lng": -50.91667,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 114,
+    "yearCount": 34,
+    "nearbyCount": 3
   },
   {
     "name": "Bruderheim",
@@ -1032,7 +1374,10 @@ const curatedMeteorites = [
     "lat": 53.9,
     "lng": -112.88333,
     "type": "L6",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 115,
+    "yearCount": 26,
+    "nearbyCount": 9
   },
   {
     "name": "Gressk",
@@ -1041,7 +1386,10 @@ const curatedMeteorites = [
     "lat": 53.23333,
     "lng": 27.33333,
     "type": "Iron, IIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 116,
+    "yearCount": 22,
+    "nearbyCount": 1
   },
   {
     "name": "Mocs",
@@ -1050,7 +1398,10 @@ const curatedMeteorites = [
     "lat": 46.8,
     "lng": 24.03333,
     "type": "L5-6",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 117,
+    "yearCount": 9,
+    "nearbyCount": 5
   },
   {
     "name": "Putinga",
@@ -1059,7 +1410,10 @@ const curatedMeteorites = [
     "lat": -29.03333,
     "lng": -53.05,
     "type": "L6",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 118,
+    "yearCount": 52,
+    "nearbyCount": 2
   },
   {
     "name": "North Chile",
@@ -1068,7 +1422,10 @@ const curatedMeteorites = [
     "lat": -23.0,
     "lng": -69.0,
     "type": "Iron, IIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 119,
+    "yearCount": 13,
+    "nearbyCount": 46
   },
   {
     "name": "Tianlin",
@@ -1077,7 +1434,10 @@ const curatedMeteorites = [
     "lat": 24.3,
     "lng": 106.1,
     "type": "Iron, IAB complex",
-    "status": "Found"
+    "status": "Found",
+    "rank": 120,
+    "yearCount": 25,
+    "nearbyCount": 1
   },
   {
     "name": "Morland",
@@ -1086,7 +1446,10 @@ const curatedMeteorites = [
     "lat": 39.33333,
     "lng": -100.06667,
     "type": "H6",
-    "status": "Found"
+    "status": "Found",
+    "rank": 121,
+    "yearCount": 20,
+    "nearbyCount": 78
   },
   {
     "name": "Bur-Abor",
@@ -1095,7 +1458,10 @@ const curatedMeteorites = [
     "lat": 3.98333,
     "lng": 41.65,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 122,
+    "yearCount": 358,
+    "nearbyCount": 0
   },
   {
     "name": "Estacado",
@@ -1104,7 +1470,10 @@ const curatedMeteorites = [
     "lat": 33.9,
     "lng": -101.75,
     "type": "H6",
-    "status": "Found"
+    "status": "Found",
+    "rank": 123,
+    "yearCount": 10,
+    "nearbyCount": 198
   },
   {
     "name": "Morasko",
@@ -1113,7 +1482,10 @@ const curatedMeteorites = [
     "lat": 52.46667,
     "lng": 16.9,
     "type": "Iron, IAB-MG",
-    "status": "Found"
+    "status": "Found",
+    "rank": 124,
+    "yearCount": 18,
+    "nearbyCount": 6
   },
   {
     "name": "Clovis (no. 1)",
@@ -1122,7 +1494,10 @@ const curatedMeteorites = [
     "lat": 34.3,
     "lng": -103.13472,
     "type": "H3.6",
-    "status": "Found"
+    "status": "Found",
+    "rank": 125,
+    "yearCount": 26,
+    "nearbyCount": 268
   },
   {
     "name": "Rio Limay",
@@ -1131,7 +1506,10 @@ const curatedMeteorites = [
     "lat": -39.85,
     "lng": -69.48333,
     "type": "L5",
-    "status": "Found"
+    "status": "Found",
+    "rank": 126,
+    "yearCount": 207,
+    "nearbyCount": 1
   },
   {
     "name": "Sanclerlandia",
@@ -1140,7 +1518,10 @@ const curatedMeteorites = [
     "lat": -16.21667,
     "lng": -50.3,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 127,
+    "yearCount": 47,
+    "nearbyCount": 1
   },
   {
     "name": "South Dahna",
@@ -1149,7 +1530,10 @@ const curatedMeteorites = [
     "lat": 22.56667,
     "lng": 48.3,
     "type": "Iron, IAB complex",
-    "status": "Found"
+    "status": "Found",
+    "rank": 128,
+    "yearCount": 18,
+    "nearbyCount": 5
   },
   {
     "name": "Mount Padbury",
@@ -1158,7 +1542,10 @@ const curatedMeteorites = [
     "lat": -25.66667,
     "lng": 118.1,
     "type": "Mesosiderite-A1",
-    "status": "Found"
+    "status": "Found",
+    "rank": 129,
+    "yearCount": 30,
+    "nearbyCount": 9
   },
   {
     "name": "Saint-S\u00e9verin",
@@ -1167,7 +1554,10 @@ const curatedMeteorites = [
     "lat": 45.3,
     "lng": 0.23333,
     "type": "LL6",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 130,
+    "yearCount": 24,
+    "nearbyCount": 10
   },
   {
     "name": "Lake Murray",
@@ -1176,7 +1566,10 @@ const curatedMeteorites = [
     "lat": 34.1,
     "lng": -97.0,
     "type": "Iron, IIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 131,
+    "yearCount": 30,
+    "nearbyCount": 16
   },
   {
     "name": "Miles",
@@ -1185,7 +1578,10 @@ const curatedMeteorites = [
     "lat": -27.83333,
     "lng": 150.33333,
     "type": "Iron, IIE",
-    "status": "Found"
+    "status": "Found",
+    "rank": 132,
+    "yearCount": 117,
+    "nearbyCount": 0
   },
   {
     "name": "Potter",
@@ -1194,7 +1590,10 @@ const curatedMeteorites = [
     "lat": 41.23333,
     "lng": -103.3,
     "type": "L6",
-    "status": "Found"
+    "status": "Found",
+    "rank": 133,
+    "yearCount": 23,
+    "nearbyCount": 41
   },
   {
     "name": "Suizhou",
@@ -1203,7 +1602,10 @@ const curatedMeteorites = [
     "lat": 31.61667,
     "lng": 113.46667,
     "type": "L6",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 134,
+    "yearCount": 85,
+    "nearbyCount": 4
   },
   {
     "name": "Tishomingo",
@@ -1212,7 +1614,10 @@ const curatedMeteorites = [
     "lat": 34.25,
     "lng": -96.68333,
     "type": "Iron, ungrouped",
-    "status": "Found"
+    "status": "Found",
+    "rank": 135,
+    "yearCount": 45,
+    "nearbyCount": 16
   },
   {
     "name": "Dalgety Downs",
@@ -1221,7 +1626,10 @@ const curatedMeteorites = [
     "lat": -25.33333,
     "lng": 116.18333,
     "type": "L4",
-    "status": "Found"
+    "status": "Found",
+    "rank": 136,
+    "yearCount": 23,
+    "nearbyCount": 4
   },
   {
     "name": "Boguslavka",
@@ -1230,7 +1638,10 @@ const curatedMeteorites = [
     "lat": 44.55,
     "lng": 131.63333,
     "type": "Iron, IIAB",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 137,
+    "yearCount": 19,
+    "nearbyCount": 1
   },
   {
     "name": "Dhofar 020",
@@ -1239,7 +1650,10 @@ const curatedMeteorites = [
     "lat": 19.03333,
     "lng": 54.51667,
     "type": "H4/5",
-    "status": "Found"
+    "status": "Found",
+    "rank": 138,
+    "yearCount": 689,
+    "nearbyCount": 1819
   },
   {
     "name": "Uegit",
@@ -1248,7 +1662,10 @@ const curatedMeteorites = [
     "lat": 3.81667,
     "lng": 43.33333,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 139,
+    "yearCount": 18,
+    "nearbyCount": 0
   },
   {
     "name": "Omolon",
@@ -1257,7 +1674,10 @@ const curatedMeteorites = [
     "lat": 64.02,
     "lng": 161.80833,
     "type": "Pallasite, PMG",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 140,
+    "yearCount": 39,
+    "nearbyCount": 0
   },
   {
     "name": "Pultusk",
@@ -1266,7 +1686,10 @@ const curatedMeteorites = [
     "lat": 52.76667,
     "lng": 21.26667,
     "type": "H5",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 141,
+    "yearCount": 16,
+    "nearbyCount": 4
   },
   {
     "name": "Netscha\u00ebvo",
@@ -1275,7 +1698,10 @@ const curatedMeteorites = [
     "lat": 54.23333,
     "lng": 35.15,
     "type": "Iron, IIE-an",
-    "status": "Found"
+    "status": "Found",
+    "rank": 142,
+    "yearCount": 7,
+    "nearbyCount": 7
   },
   {
     "name": "Shangdu",
@@ -1284,7 +1710,10 @@ const curatedMeteorites = [
     "lat": 42.5,
     "lng": 114.0,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 143,
+    "yearCount": 18,
+    "nearbyCount": 0
   },
   {
     "name": "St. Genevieve County",
@@ -1293,7 +1722,10 @@ const curatedMeteorites = [
     "lat": 37.96667,
     "lng": -90.31667,
     "type": "Iron, IIIF",
-    "status": "Found"
+    "status": "Found",
+    "rank": 144,
+    "yearCount": 15,
+    "nearbyCount": 8
   },
   {
     "name": "El Hammami",
@@ -1302,7 +1734,10 @@ const curatedMeteorites = [
     "lat": 23.28333,
     "lng": -10.81667,
     "type": "H5",
-    "status": "Found"
+    "status": "Found",
+    "rank": 145,
+    "yearCount": 358,
+    "nearbyCount": 3
   },
   {
     "name": "Sacramento Mountains",
@@ -1311,7 +1746,10 @@ const curatedMeteorites = [
     "lat": 32.91667,
     "lng": -104.66667,
     "type": "Iron, IIIAB",
-    "status": "Found"
+    "status": "Found",
+    "rank": 146,
+    "yearCount": 20,
+    "nearbyCount": 46
   },
   {
     "name": "Homestead",
@@ -1320,7 +1758,10 @@ const curatedMeteorites = [
     "lat": 41.8,
     "lng": -91.86667,
     "type": "L5",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 147,
+    "yearCount": 13,
+    "nearbyCount": 4
   },
   {
     "name": "New Concord",
@@ -1329,7 +1770,10 @@ const curatedMeteorites = [
     "lat": 40.0,
     "lng": -81.76667,
     "type": "L6",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 148,
+    "yearCount": 11,
+    "nearbyCount": 5
   },
   {
     "name": "Muonionalusta",
@@ -1338,7 +1782,10 @@ const curatedMeteorites = [
     "lat": 67.8,
     "lng": 23.1,
     "type": "Iron, IVA",
-    "status": "Found"
+    "status": "Found",
+    "rank": 149,
+    "yearCount": 13,
+    "nearbyCount": 0
   },
   {
     "name": "Alfianello",
@@ -1347,6 +1794,9 @@ const curatedMeteorites = [
     "lat": 45.26667,
     "lng": 10.15,
     "type": "L6",
-    "status": "Fell"
+    "status": "Fell",
+    "rank": 150,
+    "yearCount": 10,
+    "nearbyCount": 16
   }
 ];
