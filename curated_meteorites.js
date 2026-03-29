@@ -9,7 +9,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 1,
     "yearCount": 14,
-    "nearbyCount": 0
+    "classCount": 14,
+    "nearbyCount": 0,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Cape York",
@@ -21,7 +23,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 2,
     "yearCount": 5,
-    "nearbyCount": 1
+    "classCount": 233,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Campo del Cielo",
@@ -33,7 +37,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 3,
     "yearCount": 1,
-    "nearbyCount": 3
+    "classCount": 66,
+    "nearbyCount": 3,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Canyon Diablo",
@@ -45,7 +51,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 4,
     "yearCount": 10,
-    "nearbyCount": 13
+    "classCount": 66,
+    "nearbyCount": 13,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Armanty",
@@ -57,7 +65,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 5,
     "yearCount": 17,
-    "nearbyCount": 0
+    "classCount": 12,
+    "nearbyCount": 0,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Gibeon",
@@ -69,7 +79,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 6,
     "yearCount": 5,
-    "nearbyCount": 4
+    "classCount": 59,
+    "nearbyCount": 4,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Chupaderos",
@@ -81,7 +93,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 7,
     "yearCount": 8,
-    "nearbyCount": 14
+    "classCount": 233,
+    "nearbyCount": 14,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Mundrabilla",
@@ -93,7 +107,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 8,
     "yearCount": 11,
-    "nearbyCount": 239
+    "classCount": 35,
+    "nearbyCount": 239,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Sikhote-Alin",
@@ -105,7 +121,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 9,
     "yearCount": 17,
-    "nearbyCount": 0
+    "classCount": 79,
+    "nearbyCount": 0,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Bacubirito",
@@ -117,7 +135,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 10,
     "yearCount": 15,
-    "nearbyCount": 1
+    "classCount": 75,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Mbosi",
@@ -129,7 +149,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 11,
     "yearCount": 18,
-    "nearbyCount": 3
+    "classCount": 75,
+    "nearbyCount": 3,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Willamette",
@@ -141,7 +163,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 12,
     "yearCount": 12,
-    "nearbyCount": 2
+    "classCount": 233,
+    "nearbyCount": 2,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Morito",
@@ -153,7 +177,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 13,
     "yearCount": 1,
-    "nearbyCount": 13
+    "classCount": 233,
+    "nearbyCount": 13,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Nantan",
@@ -165,7 +191,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 14,
     "yearCount": 18,
-    "nearbyCount": 0
+    "classCount": 66,
+    "nearbyCount": 0,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Cranbourne",
@@ -177,7 +205,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 15,
     "yearCount": 9,
-    "nearbyCount": 3
+    "classCount": 66,
+    "nearbyCount": 3,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Santa Catharina",
@@ -189,7 +219,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 16,
     "yearCount": 13,
-    "nearbyCount": 2
+    "classCount": 35,
+    "nearbyCount": 2,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Bendeg\u00f3",
@@ -201,7 +233,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 17,
     "yearCount": 2,
-    "nearbyCount": 1
+    "classCount": 9,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Brenham",
@@ -213,7 +247,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 18,
     "yearCount": 9,
-    "nearbyCount": 46
+    "classCount": 11,
+    "nearbyCount": 46,
+    "classLore": "A rare 'stony-iron' meteorite, beautifully combining metal with rocky olivine crystals from a destroyed planetesimal's mantle."
   },
   {
     "name": "Jilin",
@@ -225,7 +261,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 19,
     "yearCount": 39,
-    "nearbyCount": 2
+    "classCount": 1695,
+    "nearbyCount": 2,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Vaca Muerta",
@@ -237,7 +275,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 20,
     "yearCount": 6,
-    "nearbyCount": 323
+    "classCount": 6,
+    "nearbyCount": 323,
+    "classLore": "A rare 'stony-iron' meteorite, beautifully combining metal with rocky olivine crystals from a destroyed planetesimal's mantle."
   },
   {
     "name": "Youndegin",
@@ -249,7 +289,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 21,
     "yearCount": 11,
-    "nearbyCount": 7
+    "classCount": 66,
+    "nearbyCount": 7,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Al Haggounia 001",
@@ -261,7 +303,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 22,
     "yearCount": 162,
-    "nearbyCount": 18
+    "classCount": 11,
+    "nearbyCount": 18,
+    "classLore": "An 'achondrite' stone that experienced intense volcanic melting on its parent asteroid billions of years ago."
   },
   {
     "name": "Toluca",
@@ -273,7 +317,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 23,
     "yearCount": 1,
-    "nearbyCount": 4
+    "classCount": 19,
+    "nearbyCount": 4,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Xifu",
@@ -285,7 +331,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 24,
     "yearCount": 234,
-    "nearbyCount": 0
+    "classCount": 37,
+    "nearbyCount": 0,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Yingde",
@@ -297,7 +345,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 25,
     "yearCount": 30,
-    "nearbyCount": 1
+    "classCount": 59,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Old Woman",
@@ -309,7 +359,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 26,
     "yearCount": 39,
-    "nearbyCount": 178
+    "classCount": 79,
+    "nearbyCount": 178,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Wabar",
@@ -321,7 +373,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 27,
     "yearCount": 15,
-    "nearbyCount": 3
+    "classCount": 233,
+    "nearbyCount": 3,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Huckitta",
@@ -333,7 +387,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 28,
     "yearCount": 18,
-    "nearbyCount": 2
+    "classCount": 11,
+    "nearbyCount": 2,
+    "classLore": "A rare 'stony-iron' meteorite, beautifully combining metal with rocky olivine crystals from a destroyed planetesimal's mantle."
   },
   {
     "name": "Navajo",
@@ -345,7 +401,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 29,
     "yearCount": 18,
-    "nearbyCount": 7
+    "classCount": 79,
+    "nearbyCount": 7,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Coahuila",
@@ -357,7 +415,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 30,
     "yearCount": 5,
-    "nearbyCount": 4
+    "classCount": 79,
+    "nearbyCount": 4,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Allende",
@@ -369,7 +429,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 31,
     "yearCount": 58,
-    "nearbyCount": 12
+    "classCount": 42,
+    "nearbyCount": 12,
+    "classLore": "A primitive 'carbonaceous chondrite' containing extremely ancient matter, including water and organic compounds."
   },
   {
     "name": "Campinorte",
@@ -381,7 +443,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 32,
     "yearCount": 117,
-    "nearbyCount": 1
+    "classCount": 75,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Henbury",
@@ -393,7 +457,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 33,
     "yearCount": 17,
-    "nearbyCount": 3
+    "classCount": 233,
+    "nearbyCount": 3,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Zhaoping",
@@ -405,7 +471,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 34,
     "yearCount": 37,
-    "nearbyCount": 0
+    "classCount": 37,
+    "nearbyCount": 0,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Santa Luzia",
@@ -417,7 +485,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 35,
     "yearCount": 18,
-    "nearbyCount": 0
+    "classCount": 79,
+    "nearbyCount": 0,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Ghubara",
@@ -429,7 +499,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 36,
     "yearCount": 21,
-    "nearbyCount": 1553
+    "classCount": 679,
+    "nearbyCount": 1553,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Gebel Kamil",
@@ -441,7 +513,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 37,
     "yearCount": 293,
-    "nearbyCount": 0
+    "classCount": 75,
+    "nearbyCount": 0,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Odessa (iron)",
@@ -453,7 +527,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 38,
     "yearCount": 15,
-    "nearbyCount": 60
+    "classCount": 66,
+    "nearbyCount": 60,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Casas Grandes",
@@ -465,7 +541,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 39,
     "yearCount": 8,
-    "nearbyCount": 1
+    "classCount": 233,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Bitburg",
@@ -477,7 +555,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 40,
     "yearCount": 3,
-    "nearbyCount": 12
+    "classCount": 37,
+    "nearbyCount": 12,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Quinn Canyon",
@@ -489,7 +569,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 41,
     "yearCount": 13,
-    "nearbyCount": 7
+    "classCount": 233,
+    "nearbyCount": 7,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Charcas",
@@ -501,7 +583,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 42,
     "yearCount": 5,
-    "nearbyCount": 3
+    "classCount": 233,
+    "nearbyCount": 3,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Santa Apolonia",
@@ -513,7 +597,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 43,
     "yearCount": 6,
-    "nearbyCount": 4
+    "classCount": 233,
+    "nearbyCount": 4,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Tsarev",
@@ -525,7 +611,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 44,
     "yearCount": 52,
-    "nearbyCount": 4
+    "classCount": 679,
+    "nearbyCount": 4,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Alkhamasin",
@@ -537,7 +625,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 45,
     "yearCount": 17,
-    "nearbyCount": 0
+    "classCount": 79,
+    "nearbyCount": 0,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Kouga Mountains",
@@ -549,7 +639,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 46,
     "yearCount": 22,
-    "nearbyCount": 1
+    "classCount": 233,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Goose Lake",
@@ -561,7 +653,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 47,
     "yearCount": 44,
-    "nearbyCount": 2
+    "classCount": 19,
+    "nearbyCount": 2,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Murnpeowie",
@@ -573,7 +667,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 48,
     "yearCount": 10,
-    "nearbyCount": 15
+    "classCount": 9,
+    "nearbyCount": 15,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Kunya-Urgench",
@@ -585,7 +681,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 49,
     "yearCount": 287,
-    "nearbyCount": 1
+    "classCount": 1695,
+    "nearbyCount": 1,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Norton County",
@@ -597,7 +695,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 50,
     "yearCount": 19,
-    "nearbyCount": 75
+    "classCount": 11,
+    "nearbyCount": 75,
+    "classLore": "An 'achondrite' stone that experienced intense volcanic melting on its parent asteroid billions of years ago."
   },
   {
     "name": "Fukang",
@@ -609,7 +709,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 51,
     "yearCount": 689,
-    "nearbyCount": 0
+    "classCount": 29,
+    "nearbyCount": 0,
+    "classLore": "A rare 'stony-iron' meteorite, beautifully combining metal with rocky olivine crystals from a destroyed planetesimal's mantle."
   },
   {
     "name": "Bilibino",
@@ -621,7 +723,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 52,
     "yearCount": 39,
-    "nearbyCount": 1
+    "classCount": 79,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Zacatecas (1792)",
@@ -633,7 +737,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 53,
     "yearCount": 1,
-    "nearbyCount": 6
+    "classCount": 75,
+    "nearbyCount": 6,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Los Sauces",
@@ -645,7 +751,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 54,
     "yearCount": 52,
-    "nearbyCount": 2
+    "classCount": 62,
+    "nearbyCount": 2,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Tucson",
@@ -657,7 +765,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 55,
     "yearCount": 8,
-    "nearbyCount": 27
+    "classCount": 75,
+    "nearbyCount": 27,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Cosby's Creek",
@@ -669,7 +779,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 56,
     "yearCount": 5,
-    "nearbyCount": 28
+    "classCount": 66,
+    "nearbyCount": 28,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Imilac",
@@ -681,7 +793,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 57,
     "yearCount": 6,
-    "nearbyCount": 82
+    "classCount": 29,
+    "nearbyCount": 82,
+    "classLore": "A rare 'stony-iron' meteorite, beautifully combining metal with rocky olivine crystals from a destroyed planetesimal's mantle."
   },
   {
     "name": "Zhigansk",
@@ -693,7 +807,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 58,
     "yearCount": 24,
-    "nearbyCount": 0
+    "classCount": 233,
+    "nearbyCount": 0,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Bondoc",
@@ -705,7 +821,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 59,
     "yearCount": 25,
-    "nearbyCount": 0
+    "classCount": 3,
+    "nearbyCount": 0,
+    "classLore": "A rare 'stony-iron' meteorite, beautifully combining metal with rocky olivine crystals from a destroyed planetesimal's mantle."
   },
   {
     "name": "Santa Rosa",
@@ -717,7 +835,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 60,
     "yearCount": 5,
-    "nearbyCount": 0
+    "classCount": 9,
+    "nearbyCount": 0,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Brahin",
@@ -729,7 +849,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 61,
     "yearCount": 5,
-    "nearbyCount": 2
+    "classCount": 29,
+    "nearbyCount": 2,
+    "classLore": "A rare 'stony-iron' meteorite, beautifully combining metal with rocky olivine crystals from a destroyed planetesimal's mantle."
   },
   {
     "name": "Red River",
@@ -741,7 +863,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 62,
     "yearCount": 5,
-    "nearbyCount": 4
+    "classCount": 233,
+    "nearbyCount": 4,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Sardis",
@@ -753,7 +877,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 63,
     "yearCount": 37,
-    "nearbyCount": 10
+    "classCount": 37,
+    "nearbyCount": 10,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Wolf Creek",
@@ -765,7 +891,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 64,
     "yearCount": 17,
-    "nearbyCount": 0
+    "classCount": 233,
+    "nearbyCount": 0,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Esquel",
@@ -777,7 +905,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 65,
     "yearCount": 19,
-    "nearbyCount": 0
+    "classCount": 29,
+    "nearbyCount": 0,
+    "classLore": "A rare 'stony-iron' meteorite, beautifully combining metal with rocky olivine crystals from a destroyed planetesimal's mantle."
   },
   {
     "name": "Gladstone (iron)",
@@ -789,7 +919,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 66,
     "yearCount": 13,
-    "nearbyCount": 1
+    "classCount": 66,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Mount Dooling",
@@ -801,7 +933,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 67,
     "yearCount": 10,
-    "nearbyCount": 5
+    "classCount": 9,
+    "nearbyCount": 5,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Krasnojarsk",
@@ -813,7 +947,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 68,
     "yearCount": 1,
-    "nearbyCount": 0
+    "classCount": 11,
+    "nearbyCount": 0,
+    "classLore": "A rare 'stony-iron' meteorite, beautifully combining metal with rocky olivine crystals from a destroyed planetesimal's mantle."
   },
   {
     "name": "Plainview (1917)",
@@ -825,7 +961,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 69,
     "yearCount": 19,
-    "nearbyCount": 249
+    "classCount": 1695,
+    "nearbyCount": 249,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Davis Mountains",
@@ -837,7 +975,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 70,
     "yearCount": 22,
-    "nearbyCount": 5
+    "classCount": 233,
+    "nearbyCount": 5,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Arispe",
@@ -849,7 +989,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 71,
     "yearCount": 9,
-    "nearbyCount": 2
+    "classCount": 9,
+    "nearbyCount": 2,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Zerhamra",
@@ -861,7 +1003,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 72,
     "yearCount": 34,
-    "nearbyCount": 4
+    "classCount": 3,
+    "nearbyCount": 4,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Itapuranga",
@@ -873,7 +1017,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 73,
     "yearCount": 1,
-    "nearbyCount": 1
+    "classCount": 66,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "La Caille",
@@ -885,7 +1031,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 74,
     "yearCount": 2,
-    "nearbyCount": 6
+    "classCount": 75,
+    "nearbyCount": 6,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Jianshi",
@@ -897,7 +1045,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 75,
     "yearCount": 20,
-    "nearbyCount": 1
+    "classCount": 233,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Adzhi-Bogdo (iron)",
@@ -909,7 +1059,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 76,
     "yearCount": 17,
-    "nearbyCount": 1
+    "classCount": 37,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Long Island",
@@ -921,7 +1073,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 77,
     "yearCount": 10,
-    "nearbyCount": 67
+    "classCount": 1796,
+    "nearbyCount": 67,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Jiddat al Harasis 073",
@@ -933,7 +1087,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 78,
     "yearCount": 440,
-    "nearbyCount": 1906
+    "classCount": 1796,
+    "nearbyCount": 1906,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Rateldraai",
@@ -945,7 +1101,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 79,
     "yearCount": 10,
-    "nearbyCount": 1
+    "classCount": 233,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Drum Mountains",
@@ -957,7 +1115,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 80,
     "yearCount": 18,
-    "nearbyCount": 11
+    "classCount": 233,
+    "nearbyCount": 11,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Grant",
@@ -969,7 +1129,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 81,
     "yearCount": 15,
-    "nearbyCount": 13
+    "classCount": 233,
+    "nearbyCount": 13,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Tamentit",
@@ -981,7 +1143,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 82,
     "yearCount": 4,
-    "nearbyCount": 17
+    "classCount": 233,
+    "nearbyCount": 17,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Trenton",
@@ -993,7 +1157,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 83,
     "yearCount": 8,
-    "nearbyCount": 8
+    "classCount": 233,
+    "nearbyCount": 8,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Haig",
@@ -1005,7 +1171,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 84,
     "yearCount": 19,
-    "nearbyCount": 87
+    "classCount": 233,
+    "nearbyCount": 87,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Knyahinya",
@@ -1017,7 +1185,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 85,
     "yearCount": 12,
-    "nearbyCount": 7
+    "classCount": 9,
+    "nearbyCount": 7,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Ochansk",
@@ -1029,7 +1199,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 86,
     "yearCount": 21,
-    "nearbyCount": 0
+    "classCount": 816,
+    "nearbyCount": 0,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Boxhole",
@@ -1041,7 +1213,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 87,
     "yearCount": 52,
-    "nearbyCount": 3
+    "classCount": 233,
+    "nearbyCount": 3,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "El Timbu",
@@ -1053,7 +1227,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 88,
     "yearCount": 20,
-    "nearbyCount": 6
+    "classCount": 62,
+    "nearbyCount": 6,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Prambanan",
@@ -1065,7 +1241,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 89,
     "yearCount": 1,
-    "nearbyCount": 8
+    "classCount": 75,
+    "nearbyCount": 8,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Wildara",
@@ -1077,7 +1255,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 90,
     "yearCount": 52,
-    "nearbyCount": 6
+    "classCount": 1695,
+    "nearbyCount": 6,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Jepara",
@@ -1089,7 +1269,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 91,
     "yearCount": 254,
-    "nearbyCount": 7
+    "classCount": 29,
+    "nearbyCount": 7,
+    "classLore": "A rare 'stony-iron' meteorite, beautifully combining metal with rocky olivine crystals from a destroyed planetesimal's mantle."
   },
   {
     "name": "Saint-Aubin",
@@ -1101,7 +1283,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 92,
     "yearCount": 52,
-    "nearbyCount": 6
+    "classCount": 233,
+    "nearbyCount": 6,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Carbo",
@@ -1113,7 +1297,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 93,
     "yearCount": 16,
-    "nearbyCount": 2
+    "classCount": 18,
+    "nearbyCount": 2,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Etter",
@@ -1125,7 +1311,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 94,
     "yearCount": 45,
-    "nearbyCount": 66
+    "classCount": 679,
+    "nearbyCount": 66,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Sayh al Uhaymir 001",
@@ -1137,7 +1325,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 95,
     "yearCount": 689,
-    "nearbyCount": 1326
+    "classCount": 679,
+    "nearbyCount": 1326,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Wallapai",
@@ -1149,7 +1339,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 96,
     "yearCount": 16,
-    "nearbyCount": 76
+    "classCount": 18,
+    "nearbyCount": 76,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Yanhuitlan",
@@ -1161,7 +1353,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 97,
     "yearCount": 3,
-    "nearbyCount": 4
+    "classCount": 59,
+    "nearbyCount": 4,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Paragould",
@@ -1173,7 +1367,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 98,
     "yearCount": 18,
-    "nearbyCount": 9
+    "classCount": 102,
+    "nearbyCount": 9,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Augustinovka",
@@ -1185,7 +1381,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 99,
     "yearCount": 20,
-    "nearbyCount": 4
+    "classCount": 233,
+    "nearbyCount": 4,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Pei Xian",
@@ -1197,7 +1395,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 100,
     "yearCount": 19,
-    "nearbyCount": 3
+    "classCount": 62,
+    "nearbyCount": 3,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Mount Joy",
@@ -1209,7 +1409,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 101,
     "yearCount": 21,
-    "nearbyCount": 6
+    "classCount": 79,
+    "nearbyCount": 6,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Mont Dieu",
@@ -1221,7 +1423,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 102,
     "yearCount": 105,
-    "nearbyCount": 8
+    "classCount": 75,
+    "nearbyCount": 8,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Hugoton",
@@ -1233,7 +1437,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 103,
     "yearCount": 16,
-    "nearbyCount": 51
+    "classCount": 1695,
+    "nearbyCount": 51,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Longtian",
@@ -1245,7 +1451,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 104,
     "yearCount": 235,
-    "nearbyCount": 1
+    "classCount": 233,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Kokstad",
@@ -1257,7 +1465,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 105,
     "yearCount": 11,
-    "nearbyCount": 3
+    "classCount": 12,
+    "nearbyCount": 3,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Bjurb\u00f6le",
@@ -1269,7 +1479,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 106,
     "yearCount": 14,
-    "nearbyCount": 5
+    "classCount": 12,
+    "nearbyCount": 5,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Millbillillie",
@@ -1281,7 +1493,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 107,
     "yearCount": 26,
-    "nearbyCount": 9
+    "classCount": 42,
+    "nearbyCount": 9,
+    "classLore": "An 'achondrite' stone that experienced intense volcanic melting on its parent asteroid billions of years ago."
   },
   {
     "name": "Mount Edith",
@@ -1293,7 +1507,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 108,
     "yearCount": 11,
-    "nearbyCount": 2
+    "classCount": 233,
+    "nearbyCount": 2,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Sterlitamak",
@@ -1305,7 +1521,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 109,
     "yearCount": 210,
-    "nearbyCount": 2
+    "classCount": 233,
+    "nearbyCount": 2,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Seymchan",
@@ -1317,7 +1535,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 110,
     "yearCount": 34,
-    "nearbyCount": 0
+    "classCount": 29,
+    "nearbyCount": 0,
+    "classLore": "A rare 'stony-iron' meteorite, beautifully combining metal with rocky olivine crystals from a destroyed planetesimal's mantle."
   },
   {
     "name": "Estherville",
@@ -1329,7 +1549,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 111,
     "yearCount": 14,
-    "nearbyCount": 6
+    "classCount": 1,
+    "nearbyCount": 6,
+    "classLore": "A rare 'stony-iron' meteorite, beautifully combining metal with rocky olivine crystals from a destroyed planetesimal's mantle."
   },
   {
     "name": "Tamarugal",
@@ -1341,7 +1563,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 112,
     "yearCount": 22,
-    "nearbyCount": 5
+    "classCount": 233,
+    "nearbyCount": 5,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Guffey",
@@ -1353,7 +1577,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 113,
     "yearCount": 16,
-    "nearbyCount": 22
+    "classCount": 75,
+    "nearbyCount": 22,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Nova Petropolis",
@@ -1365,7 +1591,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 114,
     "yearCount": 34,
-    "nearbyCount": 3
+    "classCount": 233,
+    "nearbyCount": 3,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Bruderheim",
@@ -1377,7 +1605,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 115,
     "yearCount": 26,
-    "nearbyCount": 9
+    "classCount": 1796,
+    "nearbyCount": 9,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Gressk",
@@ -1389,7 +1619,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 116,
     "yearCount": 22,
-    "nearbyCount": 1
+    "classCount": 79,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Mocs",
@@ -1401,7 +1633,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 117,
     "yearCount": 9,
-    "nearbyCount": 5
+    "classCount": 24,
+    "nearbyCount": 5,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Putinga",
@@ -1413,7 +1647,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 118,
     "yearCount": 52,
-    "nearbyCount": 2
+    "classCount": 1796,
+    "nearbyCount": 2,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "North Chile",
@@ -1425,7 +1661,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 119,
     "yearCount": 13,
-    "nearbyCount": 46
+    "classCount": 79,
+    "nearbyCount": 46,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Tianlin",
@@ -1437,7 +1675,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 120,
     "yearCount": 25,
-    "nearbyCount": 1
+    "classCount": 37,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Morland",
@@ -1449,7 +1689,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 121,
     "yearCount": 20,
-    "nearbyCount": 78
+    "classCount": 1064,
+    "nearbyCount": 78,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Bur-Abor",
@@ -1461,7 +1703,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 122,
     "yearCount": 358,
-    "nearbyCount": 0
+    "classCount": 233,
+    "nearbyCount": 0,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Estacado",
@@ -1473,7 +1717,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 123,
     "yearCount": 10,
-    "nearbyCount": 198
+    "classCount": 1064,
+    "nearbyCount": 198,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Morasko",
@@ -1485,7 +1731,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 124,
     "yearCount": 18,
-    "nearbyCount": 6
+    "classCount": 66,
+    "nearbyCount": 6,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Clovis (no. 1)",
@@ -1497,7 +1745,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 125,
     "yearCount": 26,
-    "nearbyCount": 268
+    "classCount": 10,
+    "nearbyCount": 268,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Rio Limay",
@@ -1509,7 +1759,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 126,
     "yearCount": 207,
-    "nearbyCount": 1
+    "classCount": 679,
+    "nearbyCount": 1,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Sanclerlandia",
@@ -1521,7 +1773,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 127,
     "yearCount": 47,
-    "nearbyCount": 1
+    "classCount": 233,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "South Dahna",
@@ -1533,7 +1787,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 128,
     "yearCount": 18,
-    "nearbyCount": 5
+    "classCount": 37,
+    "nearbyCount": 5,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Mount Padbury",
@@ -1545,7 +1801,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 129,
     "yearCount": 30,
-    "nearbyCount": 9
+    "classCount": 6,
+    "nearbyCount": 9,
+    "classLore": "A rare 'stony-iron' meteorite, beautifully combining metal with rocky olivine crystals from a destroyed planetesimal's mantle."
   },
   {
     "name": "Saint-S\u00e9verin",
@@ -1557,7 +1815,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 130,
     "yearCount": 24,
-    "nearbyCount": 10
+    "classCount": 231,
+    "nearbyCount": 10,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Lake Murray",
@@ -1569,7 +1829,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 131,
     "yearCount": 30,
-    "nearbyCount": 16
+    "classCount": 79,
+    "nearbyCount": 16,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Miles",
@@ -1581,7 +1843,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 132,
     "yearCount": 117,
-    "nearbyCount": 0
+    "classCount": 10,
+    "nearbyCount": 0,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Potter",
@@ -1593,7 +1857,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 133,
     "yearCount": 23,
-    "nearbyCount": 41
+    "classCount": 1796,
+    "nearbyCount": 41,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Suizhou",
@@ -1605,7 +1871,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 134,
     "yearCount": 85,
-    "nearbyCount": 4
+    "classCount": 1796,
+    "nearbyCount": 4,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Tishomingo",
@@ -1617,7 +1885,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 135,
     "yearCount": 45,
-    "nearbyCount": 16
+    "classCount": 75,
+    "nearbyCount": 16,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Dalgety Downs",
@@ -1629,7 +1899,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 136,
     "yearCount": 23,
-    "nearbyCount": 4
+    "classCount": 323,
+    "nearbyCount": 4,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Boguslavka",
@@ -1641,7 +1913,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 137,
     "yearCount": 19,
-    "nearbyCount": 1
+    "classCount": 79,
+    "nearbyCount": 1,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Dhofar 020",
@@ -1653,7 +1927,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 138,
     "yearCount": 689,
-    "nearbyCount": 1819
+    "classCount": 113,
+    "nearbyCount": 1819,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Uegit",
@@ -1665,7 +1941,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 139,
     "yearCount": 18,
-    "nearbyCount": 0
+    "classCount": 233,
+    "nearbyCount": 0,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Omolon",
@@ -1677,7 +1955,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 140,
     "yearCount": 39,
-    "nearbyCount": 0
+    "classCount": 29,
+    "nearbyCount": 0,
+    "classLore": "A rare 'stony-iron' meteorite, beautifully combining metal with rocky olivine crystals from a destroyed planetesimal's mantle."
   },
   {
     "name": "Pultusk",
@@ -1689,7 +1969,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 141,
     "yearCount": 16,
-    "nearbyCount": 4
+    "classCount": 1695,
+    "nearbyCount": 4,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Netscha\u00ebvo",
@@ -1701,7 +1983,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 142,
     "yearCount": 7,
-    "nearbyCount": 7
+    "classCount": 5,
+    "nearbyCount": 7,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Shangdu",
@@ -1713,7 +1997,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 143,
     "yearCount": 18,
-    "nearbyCount": 0
+    "classCount": 233,
+    "nearbyCount": 0,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "St. Genevieve County",
@@ -1725,7 +2011,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 144,
     "yearCount": 15,
-    "nearbyCount": 8
+    "classCount": 9,
+    "nearbyCount": 8,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "El Hammami",
@@ -1737,7 +2025,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 145,
     "yearCount": 358,
-    "nearbyCount": 3
+    "classCount": 1695,
+    "nearbyCount": 3,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Sacramento Mountains",
@@ -1749,7 +2039,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 146,
     "yearCount": 20,
-    "nearbyCount": 46
+    "classCount": 233,
+    "nearbyCount": 46,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Homestead",
@@ -1761,7 +2053,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 147,
     "yearCount": 13,
-    "nearbyCount": 4
+    "classCount": 679,
+    "nearbyCount": 4,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "New Concord",
@@ -1773,7 +2067,9 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 148,
     "yearCount": 11,
-    "nearbyCount": 5
+    "classCount": 1796,
+    "nearbyCount": 5,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   },
   {
     "name": "Muonionalusta",
@@ -1785,7 +2081,9 @@ const curatedMeteorites = [
     "status": "Found",
     "rank": 149,
     "yearCount": 13,
-    "nearbyCount": 0
+    "classCount": 59,
+    "nearbyCount": 0,
+    "classLore": "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
   },
   {
     "name": "Alfianello",
@@ -1797,6 +2095,8 @@ const curatedMeteorites = [
     "status": "Fell",
     "rank": 150,
     "yearCount": 10,
-    "nearbyCount": 16
+    "classCount": 1796,
+    "nearbyCount": 16,
+    "classLore": "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
   }
 ];

@@ -22,6 +22,23 @@ def get_distance_miles(lat1, lon1, lat2, lon2):
     c = 2 * math.atan2(math.sqrt(a), math.sqrt(1-a))
     return R * c
 
+def generate_class_lore(recclass):
+    cls = recclass.lower()
+    if "iron" in cls:
+        return "A dense metallic fragment originating from the core of an ancient, shattered asteroid."
+    elif "pallas" in cls or "mesosid" in cls:
+        return "A rare 'stony-iron' meteorite, beautifully combining metal with rocky olivine crystals from a destroyed planetesimal's mantle."
+    elif "martian" in cls or "shergottite" in cls or "nakhlite" in cls or "chassignite" in cls:
+        return "A piece of Martian crust blasted into space by a massive impact before eventually falling to Earth!"
+    elif "lunar" in cls:
+        return "A chunk of the Moon's surface, ejected during a violent cratering event and caught by Earth's gravity."
+    elif "howardite" in cls or "eucrite" in cls or "diogenite" in cls or "achondrite" in cls or "aubrite" in cls:
+        return "An 'achondrite' stone that experienced intense volcanic melting on its parent asteroid billions of years ago."
+    elif "c" in cls.split()[0] or "carbonaceous" in cls:
+        return "A primitive 'carbonaceous chondrite' containing extremely ancient matter, including water and organic compounds."
+    else:
+        return "A 'stony chondrite', essentially unchanged since the very dawn of the solar system 4.5 billion years ago."
+
 def clean_data():
     if not os.path.exists(INPUT_CSV):
         print(f"Error: {INPUT_CSV} not found.")
@@ -72,10 +89,15 @@ def clean_data():
     
     # Calculate global year counts across the entire 45k valid set
     year_counts = {}
+    class_counts = {}
     for m in all_valid_meteorites:
         yr = m["year"]
         if yr != "Unknown":
             year_counts[yr] = year_counts.get(yr, 0) + 1
+            
+        cls = m["type"]
+        if cls != "Unknown":
+            class_counts[cls] = class_counts.get(cls, 0) + 1
             
     # Slice the list to keep only the absolute heaviest "Titan" meteorites
     titan_meteorites = all_valid_meteorites[:TOP_N_HEAVIEST]
@@ -91,7 +113,11 @@ def clean_data():
         yr = titan["year"]
         titan["yearCount"] = year_counts.get(yr, 1) if yr != "Unknown" else 1
         
-        # 3. Local Area Density (100 miles)
+        # 3. Class Rarity
+        cls = titan["type"]
+        titan["classCount"] = class_counts.get(cls, 1) if cls != "Unknown" else 1
+        
+        # 4. Local Area Density (100 miles)
         # We check this meteorite's lat/lng against EVERY OTHER meteorite in the 45k dataset
         nearby = 0
         for other in all_valid_meteorites:
@@ -104,6 +130,9 @@ def clean_data():
                 nearby += 1
                 
         titan["nearbyCount"] = nearby
+        
+        # 5. Class Lore
+        titan["classLore"] = generate_class_lore(titan["type"])
 
     # Save as a JavaScript file so the browser can load it without CORS/Server issues
     js_content = f"const curatedMeteorites = {json.dumps(titan_meteorites, indent=2)};"
